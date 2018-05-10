@@ -1,0 +1,8 @@
+Welcome to the Educational-Updates wiki!
+lets know your educational updates using this links.
+
+[coe1.annauniv.edu student login](https://www.sukuled.com)
+
+[coe2.annauniv.edu student login](https://www.sukuled.com)
+
+[TNDTE Results April 2018](https://www.sukuled.com/tndte)
